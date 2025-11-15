@@ -1,0 +1,2061 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>IPH DESIGN PRINTING SRL – Mobilier și bucătării la comandă în Gilău</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IPH DESIGN PRINTING SRL – atelier de mobilier rezidențial și instituțional și bucătării la comandă în Gilău, Someșul Rece. Design 3D, producție digitalizată și montaj complet.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: system-ui,
+                         -apple-system,
+                         BlinkMacSystemFont,
+                         "Segoe UI",
+                         sans-serif;
+            background-color: #0f1115;
+            color: #111827;
+            line-height: 1.6;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        button {
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .page-wrapper {
+            min-height: 100vh;
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(15, 23, 42, 0.95),
+                    rgba(15, 23, 42, 0.88)
+                ),
+                url("https://images.pexels.com/photos/6585763/pexels-photo-6585763.jpeg?auto=compress&cs=tinysrgb&w=1600")
+                center center / cover
+                fixed
+                no-repeat;
+        }
+
+        .nav-shell {
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            backdrop-filter: blur(14px);
+            background: linear-gradient(
+                    to right,
+                    rgba(15, 23, 42, 0.86),
+                    rgba(15, 23, 42, 0.72)
+            );
+            border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .nav-inner {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .brand-mark {
+            width: 32px;
+            height: 32px;
+            border-radius: 12px;
+            background: radial-gradient(circle at 10% 0%, #f97316, #94a3b8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 17px;
+            color: #0f172a;
+        }
+
+        .brand-text-main {
+            font-size: 16px;
+            font-weight: 600;
+            color: #e5e7eb;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .brand-text-sub {
+            font-size: 11px;
+            color: #9ca3af;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            font-size: 14px;
+        }
+
+        .nav-links a {
+            position: relative;
+            padding: 4px 0;
+            color: #e5e7eb;
+            opacity: 0.9;
+            transition: opacity 180ms ease,
+                        transform 180ms ease;
+        }
+
+        .nav-links a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -3px;
+            width: 0;
+            height: 2px;
+            border-radius: 999px;
+            background: linear-gradient(to right, #f97316, #fb923c);
+            transition: width 220ms ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+            transform: translateY(-1px);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-meta {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            font-size: 11px;
+            color: #9ca3af;
+        }
+
+        .nav-meta span:nth-child(1) {
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .nav-meta span:nth-child(2) {
+            font-size: 11px;
+            color: #e5e7eb;
+        }
+
+        .accent-button {
+            padding: 8px 16px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 500;
+            background: linear-gradient(to right, #f97316, #fb923c);
+            color: #111827;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow:
+                0 10px 25px rgba(15, 23, 42, 0.65),
+                0 0 0 1px rgba(248, 250, 252, 0.08);
+            transition:
+                transform 160ms ease,
+                box-shadow 160ms ease,
+                background-position 160ms ease,
+                opacity 160ms ease;
+            background-size: 140% 100%;
+            background-position: 0 0;
+        }
+
+        .accent-button span.icon {
+            font-size: 16px;
+        }
+
+        .accent-button:hover {
+            transform: translateY(-1px);
+            box-shadow:
+                0 16px 40px rgba(15, 23, 42, 0.8);
+            background-position: 100% 0;
+            opacity: 0.96;
+        }
+
+        .accent-button:active {
+            transform: translateY(0);
+            box-shadow:
+                0 6px 14px rgba(15, 23, 42, 0.9);
+        }
+
+        .hero {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 38px 24px 70px 24px;
+            display: grid;
+            grid-template-columns: minmax(0, 3.1fr) minmax(0, 2.1fr);
+            gap: 30px;
+            color: #f9fafb;
+        }
+
+        .hero-left {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            gap: 24px;
+        }
+
+        .hero-tag-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            font-size: 11px;
+        }
+
+        .hero-chip-main {
+            padding: 3px 10px;
+            border-radius: 999px;
+            border: 1px solid rgba(148, 163, 184, 0.7);
+            background-color: rgba(15, 23, 42, 0.78);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .hero-chip-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background: radial-gradient(circle at 30% 0, #f97316, #16a34a);
+            box-shadow:
+                0 0 0 4px rgba(34, 197, 94, 0.08);
+        }
+
+        .hero-chip-main span {
+            color: #e5e7eb;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .hero-chip-sub {
+            color: #d1d5db;
+            opacity: 0.9;
+        }
+
+        .hero-title {
+            font-size: clamp(32px, 4.4vw, 44px);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+        }
+
+        .hero-title span {
+            display: block;
+        }
+
+        .hero-title span.accent {
+            background: linear-gradient(to right, #fed7aa, #f97316);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .hero-subtitle {
+            max-width: 540px;
+            font-size: 15px;
+            color: #e5e7eb;
+        }
+
+        .hero-cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .ghost-button {
+            padding: 8px 16px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 500;
+            border: 1px solid rgba(148, 163, 184, 0.8);
+            background-color: rgba(15, 23, 42, 0.58);
+            color: #e5e7eb;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition:
+                background-color 160ms ease,
+                color 160ms ease,
+                transform 160ms ease,
+                border-color 160ms ease,
+                opacity 160ms ease;
+        }
+
+        .ghost-button:hover {
+            background-color: rgba(15, 23, 42, 0.9);
+            transform: translateY(-1px);
+            opacity: 0.98;
+        }
+
+        .hero-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 8px;
+        }
+
+        .badge-soft {
+            padding: 4px 10px;
+            border-radius: 999px;
+            background-color: rgba(17, 24, 39, 0.78);
+            font-size: 11px;
+            color: #cbd5f5;
+            border: 1px solid rgba(148, 163, 184, 0.5);
+        }
+
+        .hero-right {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .hero-card {
+            border-radius: 20px;
+            overflow: hidden;
+            background-color: rgba(15, 23, 42, 0.96);
+            box-shadow:
+                0 24px 60px rgba(0, 0, 0, 0.9);
+            border: 1px solid rgba(148, 163, 184, 0.5);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .hero-card-image {
+            position: relative;
+            height: 200px;
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(15, 23, 42, 0.5),
+                    rgba(15, 23, 42, 0.15)
+                ),
+                url("https://images.pexels.com/photos/3149374/pexels-photo-3149374.jpeg?auto=compress&cs=tinysrgb&w=1600")
+                center center / cover
+                no-repeat;
+        }
+
+        .hero-card-image-label {
+            position: absolute;
+            left: 14px;
+            bottom: 14px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 11px;
+            background-color: rgba(15, 23, 42, 0.84);
+            color: #e5e7eb;
+            border: 1px solid rgba(148, 163, 184, 0.7);
+        }
+
+        .hero-card-body {
+            padding: 16px 16px 18px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .hero-card-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #f9fafb;
+        }
+
+        .hero-card-text {
+            font-size: 13px;
+            color: #d1d5db;
+        }
+
+        .hero-card-footer {
+            margin-top: 6px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .hero-card-meta {
+            font-size: 11px;
+            color: #9ca3af;
+        }
+
+        .hero-card-action {
+            padding: 7px 13px;
+            border-radius: 999px;
+            background-color: #f97316;
+            font-size: 12px;
+            font-weight: 500;
+            color: #111827;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow:
+                0 12px 30px rgba(15, 23, 42, 0.8);
+            transition:
+                transform 160ms ease,
+                box-shadow 160ms ease,
+                background-color 160ms ease,
+                opacity 160ms ease;
+        }
+
+        .hero-card-action:hover {
+            transform: translateY(-1px);
+            box-shadow:
+                0 18px 40px rgba(15, 23, 42, 0.95);
+            background-color: #fb923c;
+            opacity: 0.96;
+        }
+
+        .hero-card-action span.icon {
+            font-size: 16px;
+        }
+
+        .hero-secondary-row {
+            display: grid;
+            grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.9fr);
+            gap: 12px;
+        }
+
+        .hero-stat-card {
+            border-radius: 18px;
+            padding: 14px 16px;
+            background-color: rgba(15, 23, 42, 0.96);
+            border: 1px solid rgba(148, 163, 184, 0.55);
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .hero-stat-label {
+            font-size: 11px;
+            color: #9ca3af;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+        }
+
+        .hero-stat-value {
+            font-size: 18px;
+            font-weight: 600;
+            color: #fbbf24;
+        }
+
+        .hero-stat-sub {
+            font-size: 12px;
+            color: #d1d5db;
+        }
+
+        .hero-tag-card {
+            border-radius: 18px;
+            padding: 14px 16px;
+            background-color: rgba(15, 23, 42, 0.9);
+            border: 1px dashed rgba(148, 163, 184, 0.7);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .hero-tag-title {
+            font-size: 13px;
+            font-weight: 500;
+            color: #e5e7eb;
+        }
+
+        .hero-tag-labels {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 4px;
+        }
+
+        .hero-tag-labels span {
+            padding: 3px 8px;
+            border-radius: 999px;
+            font-size: 11px;
+            border: 1px solid rgba(148, 163, 184, 0.7);
+            color: #cbd5f5;
+        }
+
+        .section-shell {
+            background-color: #020617;
+        }
+
+        .section-inner {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 48px 24px 56px 24px;
+            display: grid;
+            grid-template-columns: minmax(0, 3.2fr) minmax(0, 2.3fr);
+            gap: 40px;
+        }
+
+        .section-header {
+            max-width: 540px;
+        }
+
+        .section-kicker {
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #6b7280;
+            margin-bottom: 6px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            letter-spacing: -0.03em;
+            color: #e5e7eb;
+            margin-bottom: 10px;
+        }
+
+        .section-lead {
+            font-size: 14px;
+            color: #9ca3af;
+        }
+
+        .section-body {
+            font-size: 14px;
+            color: #9ca3af;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .section-highlight-box {
+            border-radius: 16px;
+            padding: 16px 18px;
+            background: radial-gradient(circle at 0 0, rgba(248, 250, 252, 0.06), transparent 55%);
+            border: 1px solid rgba(55, 65, 81, 0.9);
+            color: #e5e7eb;
+            font-size: 13px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .section-highlight-title {
+            font-weight: 500;
+            color: #fbbf24;
+        }
+
+        .section-highlight-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            font-size: 12px;
+        }
+
+        .pill-small {
+            padding: 3px 10px;
+            border-radius: 999px;
+            background-color: rgba(15, 23, 42, 0.86);
+            border: 1px solid rgba(148, 163, 184, 0.65);
+            color: #e5e7eb;
+            font-size: 11px;
+        }
+
+        .section-visual {
+            display: grid;
+            grid-template-rows: auto auto;
+            gap: 14px;
+        }
+
+        .image-card-large {
+            position: relative;
+            border-radius: 18px;
+            overflow: hidden;
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(15, 23, 42, 0.8),
+                    rgba(15, 23, 42, 0.4)
+                ),
+                url("https://images.pexels.com/photos/373548/pexels-photo-373548.jpeg?auto=compress&cs=tinysrgb&w=1600")
+                center center / cover
+                no-repeat;
+            min-height: 210px;
+        }
+
+        .image-card-label {
+            position: absolute;
+            left: 14px;
+            bottom: 14px;
+            padding: 4px 9px;
+            border-radius: 999px;
+            font-size: 11px;
+            background-color: rgba(15, 23, 42, 0.84);
+            color: #e5e7eb;
+            border: 1px solid rgba(148, 163, 184, 0.7);
+        }
+
+        .image-card-row {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .image-card-small {
+            position: relative;
+            border-radius: 14px;
+            overflow: hidden;
+            min-height: 90px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .image-card-small:nth-child(1) {
+            background-image: url("https://images.pexels.com/photos/1080696/pexels-photo-1080696.jpeg?auto=compress&cs=tinysrgb&w=1600");
+        }
+
+        .image-card-small:nth-child(2) {
+            background-image: url("https://images.pexels.com/photos/7535050/pexels-photo-7535050.jpeg?auto=compress&cs=tinysrgb&w=1600");
+        }
+
+        .image-card-small:nth-child(3) {
+            background-image: url("https://images.pexels.com/photos/6585765/pexels-photo-6585765.jpeg?auto=compress&cs=tinysrgb&w=1600");
+        }
+
+        .image-card-small span {
+            position: absolute;
+            left: 10px;
+            bottom: 10px;
+            font-size: 11px;
+            padding: 3px 8px;
+            border-radius: 999px;
+            background-color: rgba(15, 23, 42, 0.78);
+            color: #f9fafb;
+        }
+
+        .services-shell {
+            background-color: #020617;
+            border-top: 1px solid #111827;
+        }
+
+        .services-inner {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 46px 24px 56px 24px;
+        }
+
+        .services-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 24px;
+            margin-bottom: 26px;
+        }
+
+        .services-header-left {
+            max-width: 520px;
+        }
+
+        .services-kicker {
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #6b7280;
+            margin-bottom: 6px;
+        }
+
+        .services-title {
+            font-size: 24px;
+            letter-spacing: -0.03em;
+            color: #e5e7eb;
+            margin-bottom: 10px;
+        }
+
+        .services-lead {
+            font-size: 14px;
+            color: #9ca3af;
+        }
+
+        .services-tagline {
+            font-size: 12px;
+            color: #6b7280;
+            max-width: 260px;
+            text-align: right;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .service-card {
+            border-radius: 18px;
+            padding: 18px 18px 20px 18px;
+            background: radial-gradient(circle at top left, rgba(248, 250, 252, 0.05), transparent 60%);
+            border: 1px solid rgba(31, 41, 55, 0.9);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 14px;
+        }
+
+        .service-icon {
+            width: 28px;
+            height: 28px;
+            border-radius: 999px;
+            background-color: rgba(15, 23, 42, 0.96);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            color: #f97316;
+            margin-bottom: 8px;
+        }
+
+        .service-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #e5e7eb;
+            margin-bottom: 4px;
+        }
+
+        .service-body {
+            font-size: 13px;
+            color: #9ca3af;
+        }
+
+        .service-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 8px;
+        }
+
+        .service-chip {
+            padding: 3px 8px;
+            border-radius: 999px;
+            border: 1px solid rgba(55, 65, 81, 0.9);
+            font-size: 11px;
+            color: #9ca3af;
+        }
+
+        .service-link {
+            font-size: 12px;
+            color: #f97316;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            opacity: 0.9;
+            transition: opacity 160ms ease,
+                        transform 160ms ease;
+        }
+
+        .service-link:hover {
+            opacity: 1;
+            transform: translateX(2px);
+        }
+
+        .benefits-shell {
+            background-color: #020617;
+            border-top: 1px solid #111827;
+        }
+
+        .benefits-inner {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 46px 24px 50px 24px;
+            display: grid;
+            grid-template-columns: minmax(0, 2.5fr) minmax(0, 2.4fr);
+            gap: 32px;
+        }
+
+        .benefits-header {
+            max-width: 520px;
+        }
+
+        .benefits-kicker {
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #6b7280;
+            margin-bottom: 5px;
+        }
+
+        .benefits-title {
+            font-size: 22px;
+            letter-spacing: -0.03em;
+            color: #e5e7eb;
+            margin-bottom: 8px;
+        }
+
+        .benefits-lead {
+            font-size: 14px;
+            color: #9ca3af;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 14px;
+        }
+
+        .benefit-card {
+            border-radius: 16px;
+            padding: 14px 16px 16px 16px;
+            background: radial-gradient(circle at top right, rgba(248, 250, 252, 0.06), transparent 55%);
+            border: 1px solid rgba(31, 41, 55, 0.9);
+            display: grid;
+            grid-template-columns: auto minmax(0, 1fr);
+            gap: 12px;
+        }
+
+        .benefit-index {
+            width: 26px;
+            height: 26px;
+            border-radius: 999px;
+            background-color: rgba(15, 23, 42, 0.96);
+            border: 1px solid rgba(55, 65, 81, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: #fbbf24;
+            font-weight: 500;
+        }
+
+        .benefit-body {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .benefit-title {
+            font-size: 14px;
+            color: #e5e7eb;
+            font-weight: 500;
+        }
+
+        .benefit-text {
+            font-size: 13px;
+            color: #9ca3af;
+        }
+
+        .benefits-side {
+            border-radius: 20px;
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(15, 23, 42, 0.98),
+                    rgba(15, 23, 42, 0.9)
+                );
+            border: 1px solid rgba(55, 65, 81, 0.9);
+            padding: 18px 18px 18px 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .benefits-side-title {
+            font-size: 14px;
+            color: #e5e7eb;
+            font-weight: 500;
+        }
+
+        .benefits-side-text {
+            font-size: 13px;
+            color: #9ca3af;
+        }
+
+        .benefits-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 4px;
+        }
+
+        .benefits-tags span {
+            padding: 3px 9px;
+            border-radius: 999px;
+            font-size: 11px;
+            background-color: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(55, 65, 81, 0.9);
+            color: #cbd5f5;
+        }
+
+        .benefits-footer-note {
+            font-size: 11px;
+            color: #6b7280;
+            margin-top: 6px;
+        }
+
+        .process-shell {
+            background-color: #020617;
+            border-top: 1px solid #111827;
+        }
+
+        .process-inner {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 46px 24px 56px 24px;
+        }
+
+        .process-header {
+            max-width: 540px;
+            margin-bottom: 26px;
+        }
+
+        .process-kicker {
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #6b7280;
+            margin-bottom: 5px;
+        }
+
+        .process-title {
+            font-size: 22px;
+            letter-spacing: -0.03em;
+            color: #e5e7eb;
+            margin-bottom: 8px;
+        }
+
+        .process-lead {
+            font-size: 14px;
+            color: #9ca3af;
+        }
+
+        .process-flow {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            position: relative;
+        }
+
+        .process-connector {
+            position: absolute;
+            top: 38px;
+            left: 9%;
+            right: 9%;
+            height: 1px;
+            border-top: 1px dashed rgba(75, 85, 99, 0.9);
+            z-index: 0;
+        }
+
+        .process-step {
+            position: relative;
+            border-radius: 18px;
+            padding: 18px 16px 16px 16px;
+            background: radial-gradient(circle at top, rgba(248, 250, 252, 0.06), transparent 60%);
+            border: 1px solid rgba(31, 41, 55, 0.9);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            z-index: 1;
+        }
+
+        .process-number {
+            width: 26px;
+            height: 26px;
+            border-radius: 999px;
+            background-color: #020617;
+            border: 1px solid rgba(55, 65, 81, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 600;
+            color: #f97316;
+        }
+
+        .process-step-title {
+            font-size: 14px;
+            color: #e5e7eb;
+            font-weight: 500;
+        }
+
+        .process-step-text {
+            font-size: 13px;
+            color: #9ca3af;
+        }
+
+        .process-step-meta {
+            font-size: 11px;
+            color: #6b7280;
+        }
+
+        .contact-shell {
+            background-color: #020617;
+            border-top: 1px solid #111827;
+        }
+
+        .contact-inner {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 46px 24px 56px 24px;
+            display: grid;
+            grid-template-columns: minmax(0, 2.5fr) minmax(0, 2.4fr);
+            gap: 32px;
+        }
+
+        .contact-header {
+            max-width: 520px;
+        }
+
+        .contact-kicker {
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #6b7280;
+            margin-bottom: 5px;
+        }
+
+        .contact-title {
+            font-size: 22px;
+            letter-spacing: -0.03em;
+            color: #e5e7eb;
+            margin-bottom: 8px;
+        }
+
+        .contact-lead {
+            font-size: 14px;
+            color: #9ca3af;
+            margin-bottom: 16px;
+        }
+
+        .contact-points {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            font-size: 13px;
+            color: #9ca3af;
+        }
+
+        .contact-points span {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 6px;
+        }
+
+        .contact-points strong {
+            color: #e5e7eb;
+            font-weight: 500;
+        }
+
+        .contact-actions {
+            margin-top: 18px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .contact-cta-secondary {
+            padding: 8px 14px;
+            border-radius: 999px;
+            border: 1px solid rgba(55, 65, 81, 0.9);
+            background-color: rgba(15, 23, 42, 0.92);
+            font-size: 12px;
+            color: #e5e7eb;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: background-color 160ms ease,
+                        transform 160ms ease,
+                        opacity 160ms ease;
+        }
+
+        .contact-cta-secondary:hover {
+            background-color: rgba(15, 23, 42, 0.98);
+            transform: translateY(-1px);
+            opacity: 0.97;
+        }
+
+        .contact-panel {
+            border-radius: 20px;
+            background:
+                radial-gradient(circle at top right, rgba(248, 250, 252, 0.06), transparent 55%);
+            border: 1px solid rgba(31, 41, 55, 0.9);
+            padding: 18px 18px 20px 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .contact-panel-title {
+            font-size: 15px;
+            color: #e5e7eb;
+            font-weight: 500;
+        }
+
+        .contact-panel-text {
+            font-size: 13px;
+            color: #9ca3af;
+        }
+
+        .contact-panel-list {
+            margin-top: 6px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            font-size: 12px;
+            color: #9ca3af;
+        }
+
+        .contact-panel-list span::before {
+            content: "•";
+            margin-right: 5px;
+            color: #f97316;
+        }
+
+        .footer-shell {
+            background-color: #020617;
+            border-top: 1px solid #111827;
+        }
+
+        .footer-inner {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 18px 24px 22px 24px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            font-size: 11px;
+            color: #6b7280;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-brand span.logo {
+            width: 20px;
+            height: 20px;
+            border-radius: 8px;
+            background: radial-gradient(circle at 10% 0, #f97316, #94a3b8);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #9ca3af;
+        }
+
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(15, 23, 42, 0.88);
+            backdrop-filter: blur(14px);
+            z-index: 80;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal-dialog {
+            width: 100%;
+            max-width: 480px;
+            border-radius: 22px;
+            background-color: #020617;
+            border: 1px solid rgba(31, 41, 55, 0.95);
+            padding: 20px 20px 18px 20px;
+            box-shadow:
+                0 28px 80px rgba(0, 0, 0, 0.95);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .modal-title {
+            font-size: 17px;
+            color: #e5e7eb;
+            font-weight: 600;
+        }
+
+        .modal-close {
+            width: 28px;
+            height: 28px;
+            border-radius: 999px;
+            background-color: rgba(15, 23, 42, 0.96);
+            border: 1px solid rgba(55, 65, 81, 0.9);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: #9ca3af;
+            font-size: 16px;
+            transition: background-color 160ms ease,
+                        transform 160ms ease,
+                        color 160ms ease;
+        }
+
+        .modal-close:hover {
+            background-color: rgba(15, 23, 42, 1);
+            transform: translateY(-1px);
+            color: #e5e7eb;
+        }
+
+        .modal-body {
+            font-size: 13px;
+            color: #9ca3af;
+        }
+
+        .modal-body p {
+            margin-bottom: 10px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 10px;
+            margin-top: 4px;
+        }
+
+        .form-field {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .form-label {
+            font-size: 12px;
+            color: #e5e7eb;
+        }
+
+        .form-label span {
+            color: #f97316;
+        }
+
+        .form-input,
+        .form-textarea,
+        .form-select {
+            border-radius: 10px;
+            border: 1px solid rgba(55, 65, 81, 0.95);
+            background-color: rgba(15, 23, 42, 0.96);
+            padding: 8px 10px;
+            color: #e5e7eb;
+            font-size: 13px;
+            outline: none;
+            transition: border-color 140ms ease,
+                        box-shadow 140ms ease,
+                        background-color 140ms ease;
+        }
+
+        .form-input::placeholder,
+        .form-textarea::placeholder {
+            color: #6b7280;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus,
+        .form-select:focus {
+            border-color: #f97316;
+            box-shadow: 0 0 0 1px rgba(249, 115, 22, 0.5);
+            background-color: rgba(15, 23, 42, 1);
+        }
+
+        .form-textarea {
+            min-height: 96px;
+            resize: vertical;
+        }
+
+        .form-help {
+            font-size: 11px;
+            color: #6b7280;
+        }
+
+        .form-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .form-note {
+            font-size: 11px;
+            color: #6b7280;
+        }
+
+        .form-submit {
+            padding: 8px 16px;
+            border-radius: 999px;
+            background: linear-gradient(to right, #f97316, #fb923c);
+            color: #111827;
+            font-size: 13px;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow:
+                0 16px 40px rgba(0, 0, 0, 0.85);
+            transition:
+                transform 160ms ease,
+                box-shadow 160ms ease,
+                background-position 160ms ease,
+                opacity 160ms ease;
+            background-size: 140% 100%;
+            background-position: 0 0;
+        }
+
+        .form-submit:hover {
+            transform: translateY(-1px);
+            box-shadow:
+                0 22px 60px rgba(0, 0, 0, 0.95);
+            background-position: 100% 0;
+            opacity: 0.97;
+        }
+
+        .success-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 999px;
+            border: 1px solid rgba(34, 197, 94, 0.9);
+            background-color: rgba(22, 163, 74, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            color: #bbf7d0;
+            font-size: 20px;
+        }
+
+        .success-title {
+            font-size: 16px;
+            color: #e5e7eb;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .success-text {
+            font-size: 13px;
+            color: #9ca3af;
+            margin-bottom: 10px;
+        }
+
+        .success-footer {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .success-button {
+            padding: 7px 14px;
+            border-radius: 999px;
+            border: 1px solid rgba(55, 65, 81, 0.9);
+            background-color: rgba(15, 23, 42, 0.96);
+            font-size: 12px;
+            color: #e5e7eb;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: background-color 160ms ease,
+                        transform 160ms ease,
+                        opacity 160ms ease;
+        }
+
+        .success-button:hover {
+            background-color: rgba(15, 23, 42, 1);
+            transform: translateY(-1px);
+            opacity: 0.97;
+        }
+
+        @media (max-width: 960px) {
+            .hero {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .hero-right {
+                order: -1;
+            }
+
+            .section-inner {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .benefits-inner {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .contact-inner {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .hero-secondary-row {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+
+        @media (max-width: 720px) {
+            .nav-inner {
+                flex-wrap: wrap;
+                justify-content: space-between;
+                gap: 12px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: flex-start;
+            }
+
+            .hero {
+                padding-top: 28px;
+            }
+
+            .services-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .process-flow {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .process-connector {
+                display: none;
+            }
+
+            .contact-actions {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .modal-dialog {
+                margin: 0 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page-wrapper">
+    <header class="nav-shell">
+        <div class="nav-inner">
+            <div class="brand">
+                <div class="brand-mark">I</div>
+                <div>
+                    <div class="brand-text-main">IPH Design Printing</div>
+                    <div class="brand-text-sub">Mobilier la comandă · Gilău</div>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="#acasa">Acasă</a>
+                <a href="#studio">Atelierul nostru</a>
+                <a href="#servicii">Servicii</a>
+                <a href="#beneficii">De ce noi</a>
+                <a href="#proces">Proces</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-right">
+                <div class="nav-meta">
+                    <span>Program studio</span>
+                    <span>Luni – Vineri, 09:00 – 18:00</span>
+                </div>
+                <button class="accent-button open-contact">
+                    <span class="icon">✉️</span>
+                    <span>Programează o consultanță</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main id="acasa">
+        <section class="hero">
+            <div class="hero-left">
+                <div class="hero-tag-row">
+                    <div class="hero-chip-main">
+                        <div class="hero-chip-dot"></div>
+                        <span>Proiectat în Someșul Rece</span>
+                    </div>
+                    <div class="hero-chip-sub">
+                        Mobilier și bucătării premium pentru locuințe și spații profesionale
+                    </div>
+                </div>
+                <h1 class="hero-title">
+                    <span>Împlinim idei de design</span>
+                    <span class="accent">în mobilier care trăiește cu tine.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    IPH DESIGN PRINTING SRL unește designul de interior, ingineria detaliului și producția digitalizată pentru a crea mobilier rezidențial și instituțional și bucătării la comandă în Gilău, adaptate la milimetru spațiului tău.
+                </p>
+                <div class="hero-cta-row">
+                    
+                    <a href="#servicii" class="ghost-button">
+                        <span>Descoperă serviciile noastre</span>
+                        <span>↳</span>
+                    </a>
+                </div>
+                <div class="hero-badges">
+                    <div class="badge-soft">Producție proprie la SOMESULUI RECE NR 1178</div>
+                    <div class="badge-soft">Soluții pentru locuințe, birouri și horeca</div>
+                    <div class="badge-soft">Design 3D și montaj complet inclus</div>
+                </div>
+            </div>
+            <aside class="hero-right">
+                <article class="hero-card">
+                    <div class="hero-card-image">
+                        <div class="hero-card-image-label">Panoramă din showroom · Gilău</div>
+                    </div>
+                    <div class="hero-card-body">
+                        <h2 class="hero-card-title">Consultanță de design pentru mobilierul tău</h2>
+                        <p class="hero-card-text">
+                            Vino cu planul apartamentului sau o simplă schiță, iar echipa noastră îți propune variante de mobilier, texturi și culori. În maximum 72 de ore primești randări 3D clare și o ofertă structurată pe module.
+                        </p>
+                        <div class="hero-card-footer">
+                            <div class="hero-card-meta">
+                                Timp mediu de la idee la ofertă: 3 zile lucrătoare
+                            </div>
+                            
+                        </div>
+                    </div>
+                </article>
+                <div class="hero-secondary-row">
+                    <div class="hero-stat-card">
+                        <div class="hero-stat-label">Experiență și proiecte</div>
+                        <div class="hero-stat-value">5+ ani</div>
+                        <div class="hero-stat-sub">
+                            Experiență cumulată a echipei în proiecte de mobilier pentru case, birouri și spații educaționale din Cluj și împrejurimi.
+                        </div>
+                    </div>
+                    <div class="hero-tag-card">
+                        <div class="hero-tag-title">Spații în care mobilierul nostru performează</div>
+                        <div class="hero-tag-labels">
+                            <span>Locuințe private</span>
+                            <span>Recepții și lobby-uri</span>
+                            <span>Săli de ședință</span>
+                            <span>Cabinete medicale</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </section>
+        <section id="studio" class="section-shell">
+            <div class="section-inner">
+                <div class="section-header">
+                    <div class="section-kicker">Despre atelier</div>
+                    <h2 class="section-title">Atelier de mobilier născut la poalele Apusenilor</h2>
+                    <p class="section-lead">
+                        La Someșul Rece, într-un spațiu de producție gândit ca un laborator de idei, IPH DESIGN PRINTING SRL transformă planurile arhitecților și schițele clienților în mobilier funcțional, calibrat pentru viața de zi cu zi.
+                    </p>
+                    <div class="section-body">
+                        <p>
+                            Echipa noastră reunește designeri de interior, ingineri și specialiști în prelucrarea lemnului care lucrează împreună de la prima discuție până la montajul ultimului front de sertar. Fiecare proiect este urmărit de un coordonator dedicat, astfel încât să știi în orice moment în ce etapă se află mobilierul tău.
+                        </p>
+                        <p>
+                            Lucrăm cu plăci din PAL și MDF de la furnizori certificați, fronturi vopsite în câmp electrostatic, feronerie premium cu amortizare și mecanisme de deschidere inteligentă. Stațiile noastre CNC și utilajele de cant modern oferă precizie ridicată și repetabilitate pentru serii mici și medii.
+                        </p>
+                        <p>
+                            Atelierul este specializat atât în mobilier pentru locuințe – bucătării, livinguri, dressinguri – cât și în amenajarea completă a spațiilor instituționale: birouri, săli de training, recepții de hotel sau clinici. Adaptăm designul la fluxul oamenilor care vor folosi spațiul, nu doar la parametrii tehnici.
+                        </p>
+                        <p>
+                            Fiecare proiect începe cu o discuție calmă, în care înțelegem stilul de viață, obiceiurile de lucru și nevoile de depozitare. Pe baza acestor informații construim scenarii de utilizare și le traducem în module de mobilier, texturi și scenarii de iluminat.
+                        </p>
+                        <p>
+                            Suntem o companie locală, dar folosim instrumente digitale care ne permit să lucrăm eficient: măsurători cu laser, schițe 3D interactive și un sistem clar de trasabilitate pentru fiecare comandă, de la tăiere până la montaj.
+                        </p>
+                    </div>
+                </div>
+                <aside class="section-visual">
+                    <div class="image-card-large">
+                        <div class="image-card-label">Showroom cu bucătării modulare și fronturi vopsite</div>
+                    </div>
+                    <div class="image-card-row">
+                        <div class="image-card-small">
+                            <span>Detaliu de colț fără rost vizibil</span>
+                        </div>
+                        <div class="image-card-small">
+                            <span>Zona de producție CNC</span>
+                        </div>
+                        <div class="image-card-small">
+                            <span>Mostre texturi și culori</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+        <section id="servicii" class="services-shell">
+            <div class="services-inner">
+                <div class="services-header">
+                    <div class="services-header-left">
+                        <div class="services-kicker">Ce facem zi de zi</div>
+                        <h2 class="services-title">Servicii de mobilier la comandă pentru locuințe și instituții</h2>
+                        <p class="services-lead">
+                            Combinăm flexibilitatea atelierului local cu rigurozitatea unei linii industriale. Dincolo de estetica finisajelor, punem accent pe ergonomie, acces ușor și durabilitate în timp.
+                        </p>
+                    </div>
+                    <div class="services-tagline">
+                        Fiecare serviciu include consultanță de design, măsurători la fața locului, montaj și reglaje finale după o perioadă de acomodare.
+                    </div>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div>
+                            <div class="service-icon">🏡</div>
+                            <h3 class="service-title">Mobilier pentru locuințe</h3>
+                            <p class="service-body">
+                                Proiectăm și realizăm livinguri, dormitoare, dressinguri și mobilier pentru holuri adaptate exact la dimensiunile spațiului. Integrăm cornișe, nișe pentru televizoare, corpuri suspendate și spații ascunse pentru cabluri, pentru un interior coerent și aerisit.
+                            </p>
+                            <p class="service-body">
+                                Propunem combinații de texturi – lemn, uni mat și lucios, inserții metalice – și folosim feronerie cu amortizare și extrageri totale, astfel încât utilizarea zilnică să fie fluidă și silențioasă.
+                            </p>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-chip">Proiecte personalizate pentru fiecare cameră</span>
+                            <a href="#contact" class="service-link">
+                                <span>Solicită o propunere</span>
+                                <span>➝</span>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <div>
+                            <div class="service-icon">🏢</div>
+                            <h3 class="service-title">Mobilier pentru spații instituționale</h3>
+                            <p class="service-body">
+                                Amenajăm birouri, recepții, săli de consiliu, școli private și clinici, respectând fluxurile de lucru și normele de siguranță. Luăm în calcul traseele cablurilor, poziționarea echipamentelor și zonele de arhivare, pentru ca mobilierul să lucreze alături de echipa ta.
+                            </p>
+                            <p class="service-body">
+                                Folosim suprafețe rezistente la trafic intens, canturi întărite și sisteme de depozitare modulare care pot fi extinse în timp fără a reface întreaga amenajare.
+                            </p>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-chip">Proiecte scalabile pentru companii</span>
+                            <a href="#contact" class="service-link">
+                                <span>Planifică o vizită la sediu</span>
+                                <span>➝</span>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="service-card">
+                        <div>
+                            <div class="service-icon">🍽️</div>
+                            <h3 class="service-title">Bucătării la comandă și integrare electrocasnice</h3>
+                            <p class="service-body">
+                                Dezvoltăm bucătării în linie, în L sau insulă, cu fronturi din MDF vopsit sau furnir și blaturi adaptate tipului de gătit. Planificăm din start prizele, corpurile de iluminat și aportul de ventilație pentru a evita improvizațiile ulterioare.
+                            </p>
+                            <p class="service-body">
+                                Integrăm electrocasnicele preferate – cuptor, plită, combină frigorifică, mașină de spălat vase – în compoziții coerente, cu înălțimi ergonomice și spații de depozitare pentru ustensilele folosite zilnic.
+                            </p>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-chip">Soluții complete pentru zona de gătit</span>
+                            <a href="#contact" class="service-link">
+                                <span>Începe cu o schiță</span>
+                                <span>➝</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="beneficii" class="benefits-shell">
+            <div class="benefits-inner">
+                <div class="benefits-header">
+                    <div class="benefits-kicker">Avantaje clare pentru proiectul tău</div>
+                    <h2 class="benefits-title">De ce clienții revin la IPH DESIGN PRINTING</h2>
+                    <p class="benefits-lead">
+                        Dincolo de linii curate și texturi bine alese, punem accent pe un proces transparent și pe o comunicare ușor de urmărit. Fiecare decizie tehnică are în spate un motiv pe care îl explicăm pe înțelesul tuturor.
+                    </p>
+                    <div class="benefits-grid">
+                        <article class="benefit-card">
+                            <div class="benefit-index">1</div>
+                            <div class="benefit-body">
+                                <h3 class="benefit-title">Experiență locală, standarde europene</h3>
+                                <p class="benefit-text">
+                                    Am amenajat apartamente noi în blocuri din Cluj, case de vacanță la munte și birouri în clădiri istorice. Știm cum să jonglăm cu pereți neregulați, grinzi vizibile sau cote atipice și adaptăm designul fără compromisuri estetice.
+                                </p>
+                            </div>
+                        </article>
+                        <article class="benefit-card">
+                            <div class="benefit-index">2</div>
+                            <div class="benefit-body">
+                                <h3 class="benefit-title">De la schiță 3D la montaj final, cu un singur partener</h3>
+                                <p class="benefit-text">
+                                    Nu externalizăm etapele critice. Aceeași echipă verifică măsurătorile, pregătește desenele de producție, supraveghează debitarea și vine la montaj, astfel încât să nu apară diferențe între ceea ce vezi în randări și mobilierul din fața ta.
+                                </p>
+                            </div>
+                        </article>
+                        <article class="benefit-card">
+                            <div class="benefit-index">3</div>
+                            <div class="benefit-body">
+                                <h3 class="benefit-title">Termene asumate și comunicare deschisă</h3>
+                                <p class="benefit-text">
+                                    Din momentul aprobării proiectului, primești un calendar clar cu date pentru producție, livrare și montaj. Dacă intervin schimbări, te anunțăm imediat și propunem soluții alternative, nu scuze.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <aside class="benefits-side">
+                    <div>
+                        <div class="benefits-side-title">Ce înseamnă, practic, colaborarea cu noi</div>
+                        <p class="benefits-side-text">
+                            Fiecare proiect începe cu o întâlnire de 60 de minute în care clarificăm stilul, bugetul și prioritățile. Apoi pregătim 2–3 variante de configurare și le rafinăm împreună până ajungem la soluția optimă.
+                        </p>
+                    </div>
+                    <div>
+                        <div class="benefits-side-title">Valori care ne ghidează deciziile</div>
+                        <div class="benefits-tags">
+                            <span>Respect pentru spațiul clientului</span>
+                            <span>Claritate în comunicare</span>
+                            <span>Responsabilitate față de materiale</span>
+                            <span>Montaj curat și predictibil</span>
+                        </div>
+                    </div>
+                    <div class="benefits-footer-note">
+                        Păstrăm schițele și cotele proiectului tău astfel încât, dacă peste câțiva ani ai nevoie de extinderi sau ajustări, să putem continua ușor povestea.
+                    </div>
+                </aside>
+            </div>
+        </section>
+        <section id="proces" class="process-shell">
+            <div class="process-inner">
+                <header class="process-header">
+                    <div class="process-kicker">Cum lucrăm</div>
+                    <h2 class="process-title">Trei pași clari de la idee la mobilier montat</h2>
+                    <p class="process-lead">
+                        Procesul nostru este gândit să fie ușor de urmărit, indiferent dacă amenajezi un apartament de 2 camere sau un etaj de birouri. Primești actualizări la fiecare etapă și ai un singur punct de contact.
+                    </p>
+                </header>
+                <div class="process-flow">
+                    <div class="process-connector"></div>
+                    <article class="process-step">
+                        <div class="process-number">1</div>
+                        <h3 class="process-step-title">Consultanță, măsurători și brief de design</h3>
+                        <p class="process-step-text">
+                            Discutăm despre modul în care folosești spațiul, stilul preferat și buget. Facem măsurători cu laser, notăm poziția instalațiilor și fotografiem zonele critice. Pe baza acestora, redactăm un scurt document de obiective, pe care îl validăm împreună.
+                        </p>
+                        <div class="process-step-meta">
+                            Livrabile: plan de încadrare a mobilierului și estimare inițială de cost.
+                        </div>
+                    </article>
+                    <article class="process-step">
+                        <div class="process-number">2</div>
+                        <h3 class="process-step-title">Concept 3D, ofertă și producție digitalizată</h3>
+                        <p class="process-step-text">
+                            Construim modelul 3D al spațiului, propunem module de mobilier și finisaje și îți trimitem randări din mai multe unghiuri. După aprobări, generăm automat listele de debitare și trimitem proiectul în producție pe utilajele CNC și liniile de finisare.
+                        </p>
+                        <div class="process-step-meta">
+                            Livrabile: randări 3D, ofertă detaliată pe componente și termen estimat de montaj.
+                        </div>
+                    </article>
+                    <article class="process-step">
+                        <div class="process-number">3</div>
+                        <h3 class="process-step-title">Livrare, montaj și ajustări fine</h3>
+                        <p class="process-step-text">
+                            Stabilim împreună ziua montajului și aducem toate piesele pregătite. Echipa noastră instalează, reglează fronturile și verifică toate mecanismele. După câteva săptămâni revenim, la cerere, pentru un tur de ajustări fine, dacă spațiul a „lucrat”.
+                        </p>
+                        <div class="process-step-meta">
+                            Livrabile: mobilier montat, instrucțiuni de întreținere și garanție pentru feronerie.
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact-shell">
+            <div class="contact-inner">
+                <div class="contact-header">
+                    <div class="contact-kicker">Hai să începem</div>
+                    <h2 class="contact-title">Scrie-ne despre proiectul tău de mobilier</h2>
+                    <p class="contact-lead">
+                        Spune-ne câteva detalii despre spațiu, stilul pe care îl ai în minte și termenul în care vrei să fie gata mobilierul. Îți răspundem prin e-mail cu întrebări suplimentare și o propunere de întâlnire la atelier sau online.
+                    </p>
+                    <div class="contact-points">
+                        <span>
+                            <strong>Ce ne ajută să știm din start:</strong>
+                            dimensiunile aproximative ale spațiului, tipul de proiect (bucătărie, living, birou, instituție) și eventuale fotografii.
+                        </span>
+                        <span>
+                            <strong>Ce îți promitem:</strong>
+                            răspuns la mesaj în maximum 2 zile lucrătoare și explicații clare pentru fiecare pas următor.
+                        </span>
+                    </div>
+                    <div class="contact-actions">
+                        <button class="accent-button open-contact">
+                            <span class="icon">✉️</span>
+                            <span>Deschide formularul de contact</span>
+                        </button>
+                        
+                    </div>
+                </div>
+                <aside class="contact-panel">
+                    <div>
+                        <h3 class="contact-panel-title">Frază de început pentru mesaj</h3>
+                        <p class="contact-panel-text">
+                            Poți folosi una dintre formulările de mai jos și să o adaptezi situației tale. Important este să surprinzi esențialul, iar noi vom veni cu întrebările de detaliu.
+                        </p>
+                        <div class="contact-panel-list">
+                            <span>„Plănuiesc să renovez bucătăria din apartamentul meu din Gilău și aș dori o propunere de mobilier la comandă.”</span>
+                            <span>„Am nevoie de mobilier pentru un spațiu de birouri de aproximativ 120 m² și caut o soluție modulară pentru birouri și depozitare.”</span>
+                            <span>„Caut o echipă care să proiecteze și să producă mobilier pentru o recepție de clinică și câteva cabinete medicale.”</span>
+                            <span>„Îmi doresc un dressing pe toată înălțimea camerei și soluții de depozitare pentru zona de intrare.”</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="contact-panel-title">Datele noastre de contact</h3>
+                        <div class="contact-points">
+                            <span>
+                                <strong>Adresă atelier:</strong>
+                                SOMESULUI RECE NR 1178, 407310 Gilău, județul Cluj, România
+                            </span>
+                            <span>
+                                <strong>E-mail:</strong>
+                                <a href="mailto:info@iphdesignprinting.pro">info@iphdesignprinting.pro</a>
+                            </span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <footer class="footer-shell">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo"></span>
+                <span>© IPH DESIGN PRINTING SRL, Gilău – Mobilier și bucătării la comandă.</span>
+            </div>
+            <div class="footer-links">
+                <span>Lucrăm cu proiecte din Cluj și localitățile învecinate.</span>
+                <span>Protejăm datele tale și le folosim doar pentru a reveni la mesajul trimis.</span>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<div class="modal-overlay" id="contact-modal">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+        <div class="modal-header">
+            <h2 class="modal-title" id="contact-modal-title">Trimite-ne un mesaj</h2>
+            <button class="modal-close" data-close-modal="contact-modal" aria-label="Închide formularul">
+                ×
+            </button>
+        </div>
+        <div class="modal-body">
+            <p>
+                Completează câmpurile de mai jos cu informațiile esențiale despre proiectul tău. Îți vom răspunde prin e-mail cu câteva întrebări suplimentare și o propunere de întâlnire.
+            </p>
+            <form id="contact-form">
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label class="form-label" for="field-name">
+                            Nume complet <span>*</span>
+                        </label>
+                        <input
+                            id="field-name"
+                            name="name"
+                            type="text"
+                            class="form-input"
+                            required
+                            autocomplete="name"
+                            placeholder="Exemplu: Andrei Pop, arhitect sau proprietar de locuință"
+                        >
+                    </div>
+                    <div class="form-field">
+                        <label class="form-label" for="field-email">
+                            Adresă de e-mail <span>*</span>
+                        </label>
+                        <input
+                            id="field-email"
+                            name="email"
+                            type="email"
+                            class="form-input"
+                            required
+                            autocomplete="email"
+                            placeholder="Exemplu: nume@domeniu.ro"
+                        >
+                        <div class="form-help">
+                            Vom folosi această adresă doar pentru a răspunde la mesajul tău.
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label class="form-label" for="field-type">
+                            Tip de proiect <span>*</span>
+                        </label>
+                        <select
+                            id="field-type"
+                            name="projectType"
+                            class="form-select"
+                            required
+                        >
+                            <option value="">Selectează o opțiune</option>
+                            <option value="bucatarie">Bucătărie la comandă</option>
+                            <option value="locuinta">Mobilier pentru locuință (living, dormitor, dressing)</option>
+                            <option value="birou">Mobilier pentru birou sau spațiu instituțional</option>
+                            <option value="altul">Alt tip de proiect de mobilier</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label class="form-label" for="field-message">
+                            Descrierea proiectului <span>*</span>
+                        </label>
+                        <textarea
+                            id="field-message"
+                            name="message"
+                            class="form-textarea"
+                            required
+                            placeholder="Spune-ne câteva detalii: suprafața aproximativă, tipul de spațiu, stilul preferat, termenul estimat și orice alte informații relevante."
+                        ></textarea>
+                    </div>
+                </div>
+                <div class="form-footer">
+                    <div class="form-note">
+                        Trimițând mesajul, ești de acord ca IPH DESIGN PRINTING SRL să te contacteze prin e-mail în legătură cu acest proiect.
+                    </div>
+                    <button type="submit" class="form-submit">
+                        <span>Trimite mesajul</span>
+                        <span>➤</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="modal-overlay" id="success-modal">
+    <div class="modal-dialog" role="alertdialog" aria-modal="true" aria-labelledby="success-modal-title">
+        <div class="modal-header">
+            <div class="modal-title" id="success-modal-title">Mesaj trimis cu succes</div>
+            <button class="modal-close" data-close-modal="success-modal" aria-label="Închide notificarea">
+                ×
+            </button>
+        </div>
+        <div class="modal-body">
+            <div class="success-icon">✔</div>
+            <div class="success-title">Mulțumim pentru încredere!</div>
+            <p class="success-text">
+                Am înregistrat mesajul tău și îl vom analiza împreună cu echipa de proiect. În cel mai scurt timp posibil, vei primi un e-mail de la IPH DESIGN PRINTING SRL cu următorii pași și o propunere de interval pentru o discuție detaliată.
+            </p>
+            <p class="success-text">
+                Între timp, poți pregăti planurile spațiului sau câteva fotografii care să ne ajute să înțelegem mai bine contextul în care va fi montat mobilierul.
+            </p>
+            <div class="success-footer">
+                <button class="success-button" data-close-modal="success-modal">
+                    <span>Închide</span>
+                    <span>✕</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener(
+        "DOMContentLoaded",
+        function () {
+            var navLinks = document.querySelectorAll('a[href^="#"]');
+            navLinks.forEach(function (link) {
+                link.addEventListener(
+                    "click",
+                    function (event) {
+                        var targetId = this.getAttribute("href").substring(1);
+                        var targetEl = document.getElementById(targetId);
+                        if (targetEl) {
+                            event.preventDefault();
+                            targetEl.scrollIntoView(
+                                {
+                                    behavior: "smooth",
+                                    block: "start"
+                                }
+                            );
+                        }
+                    }
+                );
+            });
+
+            var openButtons = document.querySelectorAll(".open-contact");
+            var contactModal = document.getElementById("contact-modal");
+            var successModal = document.getElementById("success-modal");
+
+            openButtons.forEach(function (btn) {
+                btn.addEventListener(
+                    "click",
+                    function () {
+                        contactModal.classList.add("active");
+                    }
+                );
+            });
+
+            var closeButtons = document.querySelectorAll("[data-close-modal]");
+            closeButtons.forEach(function (btn) {
+                btn.addEventListener(
+                    "click",
+                    function () {
+                        var modalId = this.getAttribute("data-close-modal");
+                        var modal = document.getElementById(modalId);
+                        if (modal) {
+                            modal.classList.remove("active");
+                        }
+                    }
+                );
+            });
+
+            [contactModal, successModal].forEach(function (overlay) {
+                overlay.addEventListener(
+                    "click",
+                    function (event) {
+                        if (event.target === overlay) {
+                            overlay.classList.remove("active");
+                        }
+                    }
+                );
+            });
+
+            var form = document.getElementById("contact-form");
+            form.addEventListener(
+                "submit",
+                function (event) {
+                    event.preventDefault();
+                    form.reset();
+                    contactModal.classList.remove("active");
+                    successModal.classList.add("active");
+                }
+            );
+        }
+    );
+</script>
+</body>
+</html>
